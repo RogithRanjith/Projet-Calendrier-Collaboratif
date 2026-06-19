@@ -12,20 +12,25 @@ Application web de calendrier de cours collaboratif pour universités/écoles.
 
 ```
 calendrier/
-├── index.php           ← Page principale (calendrier + toutes les modales)
-├── api.php             ← Endpoints AJAX (CRUD cours + gestion utilisateurs)
-├── check.php           ← Page de diagnostic (à supprimer après installation)
-├── .htaccess           ← Configuration Apache (encodage, index)
+├── index.php              ← Page principale (calendrier + toutes les modales)
+├── api.php                ← Endpoints AJAX (CRUD cours + gestion utilisateurs)
+├── check.php               ← Page de diagnostic (à supprimer après installation)
+├── .htaccess               ← Configuration Apache (encodage, index)
+├── .gitignore               ← Exclut users.json et check.php du dépôt Git
 ├── includes/
-│   └── auth.php        ← Sessions PHP & authentification
+│   └── auth.php            ← Sessions PHP & authentification
 ├── css/
-│   └── style.css       ← Styles complets
+│   └── style.css           ← Styles complets
 ├── js/
-│   └── app.js          ← Logique AJAX, rendu du calendrier, navigation semaine
+│   └── app.js              ← Logique AJAX, rendu du calendrier, navigation semaine
 └── data/
-    ├── schedule.json   ← Cours planifiés
-    └── users.json      ← Utilisateurs et rôles
+    ├── schedule.json       ← Cours planifiés
+    ├── users.json          ← Utilisateurs et rôles (NON versionné — contient des mots de passe)
+    └── users.example.json  ← Modèle à copier en users.json (versionné, mots de passe fictifs)
 ```
+
+> ⚠️ **`data/users.json` n'est volontairement pas envoyé sur Git** (voir `.gitignore`)
+> car il contient des mots de passe en clair. Utilisez `users.example.json` comme modèle.
 
 ## Installation avec WampServer 3.3.0 (Windows)
 
@@ -36,27 +41,35 @@ calendrier/
 
 ### Étapes
 
-1. Copiez le dossier dans :
+1. Copiez le dossier dans (ou clonez le dépôt Git directement à cet endroit) :
 ```
 C:\wamp64\www\calendrier\
 ```
 
-2. Démarrez WampServer — l'icône dans la barre des tâches doit être **verte**.
+2. **Si vous clonez ce dépôt depuis GitHub**, le fichier `data/users.json` n'existe pas
+   (il est volontairement exclu du dépôt car il contient des mots de passe).
+   Dupliquez le fichier d'exemple fourni et renommez la copie :
+```
+data/users.example.json  →  data/users.json
+```
+   Vous pouvez ensuite modifier les mots de passe dans `data/users.json` selon vos besoins.
 
-3. Vérifiez la version PHP : clic gauche sur l'icône WampServer → **PHP → Version** → choisissez **8.0** ou supérieur.
+3. Démarrez WampServer — l'icône dans la barre des tâches doit être **verte**.
 
-4. Ouvrez la page de diagnostic pour vérifier que tout fonctionne :
+4. Vérifiez la version PHP : clic gauche sur l'icône WampServer → **PHP → Version** → choisissez **8.0** ou supérieur.
+
+5. Ouvrez la page de diagnostic pour vérifier que tout fonctionne :
 ```
 http://localhost/calendrier/check.php
 ```
 
-5. Si tout est vert, ouvrez le calendrier (en adaptant le port si nécessaire) :
+6. Si tout est vert, ouvrez le calendrier (en adaptant le port si nécessaire) :
 ```
 http://localhost/calendrier/index.php
 http://localhost:8888/calendrier/index.php
 ```
 
-6. Supprimez `check.php` une fois l'installation validée.
+7. Supprimez `check.php` une fois l'installation validée.
 
 ### Permissions (si les fichiers JSON ne sont pas modifiables)
 Clic droit sur `data/schedule.json` et `data/users.json` → Propriétés → décocher **Lecture seule**.

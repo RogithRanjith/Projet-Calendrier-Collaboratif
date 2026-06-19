@@ -1,0 +1,24 @@
+# ============================================
+#  Calendrier Collaboratif — .gitignore
+# ============================================
+
+# Donnees sensibles (mots de passe en clair)
+# -> on garde users.example.json a la place
+data/users.json
+
+# Fichier de diagnostic (a ne pas exposer en production)
+check.php
+
+# Fichiers systeme Windows
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires / editeurs
+*.log
+*.bak
+*~
+.DS_Store
+
+# Dossiers de dependances (si ajoutees plus tard)
+/vendor/
+/node_modules/

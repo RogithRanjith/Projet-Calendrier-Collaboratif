@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "changeme123",
+      "nom": "Dupont",
+      "prenom": "Marie",
+      "role": "responsable",
+      "email": "admin@universite.fr"
+    },
+    {
+      "id": 2,
+      "username": "prof1",
+      "password": "changeme123",
+      "nom": "Martin",
+      "prenom": "Jean",
+      "role": "professeur",
+      "email": "j.martin@universite.fr"
+    },
+    {
+      "id": 3,
+      "username": "etudiant1",
+      "password": "changeme123",
+      "nom": "Leroy",
+      "prenom": "Lucas",
+      "role": "etudiant",
+      "email": "l.leroy@etudiant.fr"
+    }
+  ]
+}
