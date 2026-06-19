@@ -1,0 +1,95 @@
+{
+    "semaine": "2025-W01",
+    "cours": [
+        {
+            "id": 1,
+            "type": "Cours",
+            "enseignement": "Mathématiques Appliquées",
+            "enseignant": "Martin Jean",
+            "salle": "Amphi A",
+            "jour": "Lundi",
+            "heure_debut": "08:00",
+            "heure_fin": "10:00",
+            "groupes": [
+                "G1",
+                "G2",
+                "G3"
+            ],
+            "couleur": "#4A90D9"
+        },
+        {
+            "id": 2,
+            "type": "TD",
+            "enseignement": "Mathématiques Appliquées",
+            "enseignant": "Bernard Sophie",
+            "salle": "Salle 101",
+            "jour": "Mardi",
+            "heure_debut": "10:00",
+            "heure_fin": "12:00",
+            "groupes": [
+                "G1"
+            ],
+            "couleur": "#E67E22"
+        },
+        {
+            "id": 3,
+            "type": "TP",
+            "enseignement": "Informatique",
+            "enseignant": "Martin Jean",
+            "salle": "Labo Info 2",
+            "jour": "Mercredi",
+            "heure_debut": "14:00",
+            "heure_fin": "16:00",
+            "groupes": [
+                "G2"
+            ],
+            "couleur": "#27AE60"
+        },
+        {
+            "id": 4,
+            "type": "Cours",
+            "enseignement": "Programmation Web",
+            "enseignant": "Bernard Sophie",
+            "salle": "Amphi B",
+            "jour": "Jeudi",
+            "heure_debut": "09:00",
+            "heure_fin": "11:00",
+            "groupes": [
+                "G1",
+                "G2",
+                "G3"
+            ],
+            "couleur": "#8E44AD"
+        },
+        {
+            "id": 5,
+            "type": "TD",
+            "enseignement": "Programmation Web",
+            "enseignant": "Martin Jean",
+            "salle": "Salle 205",
+            "jour": "Vendredi",
+            "heure_debut": "13:00",
+            "heure_fin": "15:00",
+            "groupes": [
+                "G3"
+            ],
+            "couleur": "#E67E22"
+        },
+        {
+            "id": 6,
+            "type": "Cours",
+            "enseignement": "Informatique",
+            "enseignant": "Jean Henry",
+            "salle": "Amphi B",
+            "jour": "Lundi",
+            "heure_debut": "11:00",
+            "heure_fin": "13:00",
+            "groupes": [
+                "G1",
+                "G2",
+                "G3"
+            ],
+            "couleur": "#3B5BDB"
+        }
+    ]
+}
