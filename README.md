@@ -1,5 +1,6 @@
 # 📅 Calendrier Collaboratif
 
+(Projet de L3 Informatique - option Programmation Web)
 Application web de calendrier de cours collaboratif pour universités/écoles.
 
 ## Stack technique
@@ -27,59 +28,6 @@ calendrier/
     ├── schedule.json       ← Cours planifiés
     ├── users.json          ← Utilisateurs et rôles (NON versionné — contient des mots de passe)
     └── users.example.json  ← Modèle à copier en users.json (versionné, mots de passe fictifs)
-```
-
-> ⚠️ **`data/users.json` n'est volontairement pas envoyé sur Git** (voir `.gitignore`)
-> car il contient des mots de passe en clair. Utilisez `users.example.json` comme modèle.
-
-## Installation avec WampServer 3.3.0 (Windows)
-
-### Prérequis
-- WampServer 3.3.0 64bit
-- PHP 7.1 minimum (PHP 8.0+ recommandé)
-- Apache 2.4+
-
-### Étapes
-
-1. Copiez le dossier dans (ou clonez le dépôt Git directement à cet endroit) :
-```
-C:\wamp64\www\calendrier\
-```
-
-2. **Si vous clonez ce dépôt depuis GitHub**, le fichier `data/users.json` n'existe pas
-   (il est volontairement exclu du dépôt car il contient des mots de passe).
-   Dupliquez le fichier d'exemple fourni et renommez la copie :
-```
-data/users.example.json  →  data/users.json
-```
-   Vous pouvez ensuite modifier les mots de passe dans `data/users.json` selon vos besoins.
-
-3. Démarrez WampServer — l'icône dans la barre des tâches doit être **verte**.
-
-4. Vérifiez la version PHP : clic gauche sur l'icône WampServer → **PHP → Version** → choisissez **8.0** ou supérieur.
-
-5. Ouvrez la page de diagnostic pour vérifier que tout fonctionne :
-```
-http://localhost/calendrier/check.php
-```
-
-6. Si tout est vert, ouvrez le calendrier (en adaptant le port si nécessaire) :
-```
-http://localhost/calendrier/index.php
-http://localhost:8888/calendrier/index.php
-```
-
-7. Supprimez `check.php` une fois l'installation validée.
-
-### Permissions (si les fichiers JSON ne sont pas modifiables)
-Clic droit sur `data/schedule.json` et `data/users.json` → Propriétés → décocher **Lecture seule**.
-
-### Problème `.htaccess` → Internal Server Error
-Si vous obtenez une erreur 500, remplacez le contenu du `.htaccess` par :
-```
-AddDefaultCharset UTF-8
-DirectoryIndex index.php
-Options -Indexes
 ```
 
 ## Comptes de démonstration
@@ -125,11 +73,6 @@ qui empêche `position: sticky` de fonctionner à l'intérieur d'un `overflow-x:
 ```
 
 Le scroll horizontal est synchronisé entre les deux via JavaScript.
-
-### Compatibilité PHP
-Le code utilise uniquement de la syntaxe compatible **PHP 7.1+** :
-- Pas d'arrow functions (`fn() =>`) — utilisation de `function() use ()`
-- Chemins absolus avec `__DIR__` pour tous les `require_once`
 
 ## API (api.php)
 
